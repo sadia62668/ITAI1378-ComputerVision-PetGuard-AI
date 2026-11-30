@@ -5,7 +5,7 @@
 **Course:** ITAI 1378 Computer Vision and AI  
 **Project:** Final Build, Tier 1  
 **Team:** Huong Nguyen, Sadia Saeed, Cherluk Sumdin, Mehmiyah Rouf  
-**Repository:** https://github.com/iamhuongthn/PetGuard-AI
+
 
 ## Overview
 
