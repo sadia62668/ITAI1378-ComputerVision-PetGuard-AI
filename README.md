@@ -147,3 +147,7 @@ AI tools assisted with development and documentation. Specific uses, changes, an
 ## Next steps
 
 Verify labels against original video, test more scenes containing both SAFE and VIOLATION states, improve boundary handling, and investigate camera motion compensation and individual pet tracking for a future version.
+
+## Final Presentation and Demo
+
+[Download PetGuard AI Final Presentation and Demo (205 MB)](https://github.com/sadia62668/ITAI1378-ComputerVision-PetGuard-AI/releases/download/v1.0/PetGuard_PPT.presntation_With_Demo.zip)
